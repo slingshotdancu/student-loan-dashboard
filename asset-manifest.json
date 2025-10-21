@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/student-loan-dashboard/static/css/main.315f2851.css",
+    "main.js": "/student-loan-dashboard/static/js/main.e6a596c9.js",
+    "static/js/453.a2ca2354.chunk.js": "/student-loan-dashboard/static/js/453.a2ca2354.chunk.js",
+    "index.html": "/student-loan-dashboard/index.html",
+    "main.315f2851.css.map": "/student-loan-dashboard/static/css/main.315f2851.css.map",
+    "main.e6a596c9.js.map": "/student-loan-dashboard/static/js/main.e6a596c9.js.map",
+    "453.a2ca2354.chunk.js.map": "/student-loan-dashboard/static/js/453.a2ca2354.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.315f2851.css",
+    "static/js/main.e6a596c9.js"
+  ]
+}
